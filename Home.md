@@ -8,7 +8,7 @@ All files in the tree are modified unless denoted with "(added)".
 - `Blocks`
   - `com.google.blocks`
     - `ftcrobotcontroller.hardware`
-      - `HardwareItemMap.java`
+      - [`HardwareItemMap.java`](HardwareItemMap)
 - `FtcCommon`
   - `com.qualcomm.ftccommon`
     - `configuration`
