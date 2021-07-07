@@ -1,0 +1,76 @@
+
+Modified and Added Code
+-----------------------
+All modified and added code exists within a build flavor called `sim` in order to avoid losing the original FTC code.
+The following tree lists all of the original Java files that are modified in the `sim` build flavor.
+All files in the tree are modified unless denoted with "(added)".
+
+- `Blocks`
+  - `com.google.blocks`
+    - `ftcrobotcontroller.hardware`
+      - `HardwareItemMap.java`
+- `FtcCommon`
+  - `com.qualcomm.ftccommon`
+    - `configuration`
+      - `RobotConfigFileManager.java`
+    - `FtcEventLoop.java`
+    - `FtcEventLoopHandler.java`
+    - `FtcRobotControllerService.java`
+    - `UpdateUI.java`
+- `FtcRobotController`
+  - `org.firstinspires.ftc.robotcontroller`
+    - `internal`
+      - `FtcRobotControllerActivity.java`
+- `RobotCore`
+  - `com.dekaresearch.robotcore` (added)
+    - `simulation`
+      - `SimulationConstants.java`
+  - `com.qualcomm.robotcore`
+    - `wifi`
+      - `EmulationLoopbackAssistant.java` (added)
+      - `ExternalApAssistant.java` (added)
+      - `NetworkConnectionFactory.java`
+      - `NetworkType.java`
+- `RobotServer`
+  - `org.firstinspires.ftc.robotserver`
+    - `internal.webserver`
+      - `CoreRobotWebServer.java`
+- `Simulation` (added)
+  - `com.dekaresearch.simulation`
+    - `data`
+      - `AccelerometerData.java`
+      - `AIData.java`
+      - `DIOData.java`
+      - `DriverStationData.java`
+      - `EncoderData.java`
+      - `GyroData.java`
+      - `PWMData.java`
+      - `RoboRIOData.java`
+      - `SimDataValue.java`
+    - `hardware`
+      - `SimAccelerationSensor.java`
+      - `SimAnalogInputController.java`
+      - `SimDcMotor.java`
+      - `SimDcMotorEncoded.java`
+      - `SimDigitalChannel.java`
+      - `SimGyroSensor.java`
+      - `SimVoltageSensor.java`
+    - `romi`
+      - `RomiHardwareFactory.java`
+    - `util`
+      - `EmulationDetection.java`
+      - `MiniPID.java`
+    - `websockets`
+      - `AccelerometerProvider.java`
+      - `AIProvider.java`
+      - `DIOProvider.java`
+      - `DriverStationProvider.java`
+      - `EncoderProvider.java`
+      - `GyroProvider.java`
+      - `Provider.java`
+      - `PWMProvider.java`
+      - `RoboRIOProvider.java`
+      - `SimulationWebSocketClient.java`
+      - `SimulationWebSocketHandler.java`
+      - `WebSocketJson.java`
+    - `SimulationOpModeListener.java`
