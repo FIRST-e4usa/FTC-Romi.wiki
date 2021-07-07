@@ -12,7 +12,7 @@ All files in the tree are modified unless denoted with "(added)".
 - `FtcCommon`
   - `com.qualcomm.ftccommon`
     - `configuration`
-      - `RobotConfigFileManager.java`
+      - [`RobotConfigFileManager.java`](RobotConfigFileManager)
     - `FtcEventLoop.java`
     - `FtcEventLoopHandler.java`
     - `FtcRobotControllerService.java`
