@@ -34,7 +34,7 @@ All files in the tree are modified unless denoted with "(added)".
 - `RobotServer`
   - `org.firstinspires.ftc.robotserver`
     - `internal.webserver`
-      - `CoreRobotWebServer.java`
+      - [`CoreRobotWebServer.java`](CoreRobotWebServer)
 - `Simulation` (added)
   - `com.dekaresearch.simulation`
     - `data`
