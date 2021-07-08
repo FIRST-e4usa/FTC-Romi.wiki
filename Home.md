@@ -13,10 +13,10 @@ All files in the tree are modified unless denoted with "(added)".
   - `com.qualcomm.ftccommon`
     - `configuration`
       - [`RobotConfigFileManager.java`](RobotConfigFileManager)
-    - `FtcEventLoop.java`
-    - `FtcEventLoopHandler.java`
-    - `FtcRobotControllerService.java`
-    - `UpdateUI.java`
+    - [`FtcEventLoop.java`](FtcEventLoop)
+    - [`FtcEventLoopHandler.java`](FtcEventLoopHandler)
+    - [`FtcRobotControllerService.java`](FtcRobotControllerService)
+    - [`UpdateUI.java`](UpdateUI)
 - `FtcRobotController`
   - `org.firstinspires.ftc.robotcontroller`
     - `internal`
