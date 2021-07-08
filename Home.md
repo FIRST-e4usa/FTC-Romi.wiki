@@ -20,7 +20,7 @@ All files in the tree are modified unless denoted with "(added)".
 - `FtcRobotController`
   - `org.firstinspires.ftc.robotcontroller`
     - `internal`
-      - `FtcRobotControllerActivity.java`
+      - [`FtcRobotControllerActivity.java`](FtcRobotControllerActivity)
 - `RobotCore`
   - `com.dekaresearch.robotcore` (added)
     - `simulation`
