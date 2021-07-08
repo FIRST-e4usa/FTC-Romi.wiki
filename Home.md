@@ -29,8 +29,8 @@ All files in the tree are modified unless denoted with "(added)".
     - `wifi`
       - `EmulationLoopbackAssistant.java` (added)
       - `ExternalApAssistant.java` (added)
-      - `NetworkConnectionFactory.java`
-      - `NetworkType.java`
+      - [`NetworkConnectionFactory.java`](NetworkConnectionFactory)
+      - [`NetworkType.java`](NetworkType)
 - `RobotServer`
   - `org.firstinspires.ftc.robotserver`
     - `internal.webserver`
