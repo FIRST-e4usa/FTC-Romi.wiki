@@ -34,7 +34,7 @@ All files in the tree are modified unless denoted with "(added)".
       - [`CoreRobotWebServer.java`](CoreRobotWebServer)
 - `Simulation` (added)
   - `com.dekaresearch.simulation`
-    - `data`
+    - [`data`](Simulation-Data)
       - `AccelerometerData.java`
       - `AIData.java`
       - `DIOData.java`
@@ -43,7 +43,7 @@ All files in the tree are modified unless denoted with "(added)".
       - `GyroData.java`
       - `PWMData.java`
       - `RoboRIOData.java`
-      - `SimDataValue.java`
+      - [`SimDataValue.java`](SimDataValue)
     - `hardware`
       - `SimAccelerationSensor.java`
       - `SimAnalogInputController.java`
@@ -64,7 +64,7 @@ All files in the tree are modified unless denoted with "(added)".
       - `DriverStationProvider.java`
       - `EncoderProvider.java`
       - `GyroProvider.java`
-      - `Provider.java`
+      - [`Provider.java`](Provider)
       - `PWMProvider.java`
       - `RoboRIOProvider.java`
       - `SimulationWebSocketClient.java`
