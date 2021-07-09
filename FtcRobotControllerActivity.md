@@ -16,7 +16,7 @@ The class now contains the necessary instance variables and methods to interact 
 The `createUpdateUI()` method now invokes the `setExtraTextViews` method of the [`UpdateUI`](UpdateUI).
 
 The `readNetworkType()` method now sets the [`NetworkType`](NetworkType) to either `EMULATION_LOOPBACK` or `EXTERNALAP`.
-This preference is then stored in a different app preference than in the original FTC app, to avoid conflict between the two apps.
+This preference is then stored in a different app preference than in the original FTC app to avoid conflict between the two apps.
 
 The `Dimmer` functionality is disabled since this app is intended to function as a Driver Station.
 
