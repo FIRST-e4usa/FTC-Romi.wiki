@@ -46,7 +46,9 @@ Should update the appropriate [`SimDataValue`](SimDataValue) object of the simul
 
 For example:
 ```java
-if(key.equals(">vin_voltage")) { data.vinVoltage.set(value.getAsDouble()); }
+if(key.equals(">vin_voltage")) {
+    data.vinVoltage.set(value.getAsDouble());
+}
 ```
 
  * **Parameters:**
