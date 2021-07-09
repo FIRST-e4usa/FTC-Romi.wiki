@@ -15,7 +15,7 @@ It also contains the appropriate telemetry helper methods.
 
 The `Callback` subclass method `refreshNetworkStatus()` now always sets the `peerStatus` to empty.
 
-The class now has a `setExtraTextViews(TextView textTelemetry, TextView textWebSocketStatus)` which sets the text views that
+The class now has a `setExtraTextViews(TextView textTelemetry, TextView textWebSocketStatus)` method which sets the text views that
 are unique to the FTC Romi app (telemetry and WebSocket status).
 
 
