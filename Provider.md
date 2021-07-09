@@ -26,19 +26,28 @@ Creates a Provider with the `type` and `device` of the WebSocket message. More i
 
 Should register all `Consumer` callbacks to the [`SimDataValue`](SimDataValue) objects of the simulated data device this provider is attached to.
 
-For example: <pre>data.speed.registerCallback(new BasicCallback<Double>("<speed"));</pre>
+For example:
+```java
+data.speed.registerCallback(new BasicCallback<Double>("<speed"));
+```
 
 #### `public abstract void unregisterCallbacks()`
 
 Should unregister all callbacks from the [`SimDataValue`](SimDataValue) objects of the simulated data device this provider is attached to.
 
-For example: <pre>data.speed.unregisterAllCallbacks();</pre>
+For example:
+```java
+data.speed.unregisterAllCallbacks();
+```
 
 #### `public abstract void onNetValueChanged(String key, JsonElement value)`
 
 Should update the appropriate [`SimDataValue`](SimDataValue) object of the simulated data device this provider is attached to.
 
-For example: <pre>if(key.equals(">vin_voltage")) { data.vinVoltage.set(value.getAsDouble()); }</pre>
+For example:
+```java
+if(key.equals(">vin_voltage")) { data.vinVoltage.set(value.getAsDouble()); }
+```
 
  * **Parameters:**
    * `key` — The property name of the new JSON value from the WebSocket message.
